@@ -1,0 +1,2 @@
+Verified source hash, 52,569 OHLCV rows, 39 gaps, and scaler across 34,583 training decisions.
+Verified all 15 policy paths on 8,759 test steps each, 12 checkpoint selections via validation scores, and all reported means, SDs and 95% CIs.

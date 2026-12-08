@@ -1,0 +1,18 @@
+Training DQN, seed 42 (1,000 steps)
+Saved DQN_seed42.pt at step 1,000
+Training DDQN, seed 42 (1,000 steps)
+Saved DDQN_seed42.pt at step 1,000
+Training DDQN risk 5, seed 42 (1,000 steps)
+Saved DDQN_risk_5_seed42.pt at step 1,000
+Training DDQN risk 20, seed 42 (1,000 steps)
+Saved DDQN_risk_20_seed42.pt at step 1,000
+Evaluating all frozen policies on the test split.
+Matplotlib is building the font cache; this may take a moment.
+      method  return_mean  sharpe_mean  mdd_mean  volatility_mean  turnover_mean
+        Cash     0.000000          NaN  0.000000         0.000000       0.000000
+  Buy & Hold     0.004890     0.813758  0.051020         0.285253       0.004484
+    Momentum    -0.044860    -8.471169  0.055827         0.210219       0.130045
+         DQN    -0.031249    -5.054198  0.040402         0.241014       0.233184
+        DDQN    -0.039311    -8.774223  0.046953         0.177740       0.215247
+ DDQN risk 5    -0.033625    -7.819100  0.041313         0.169983       0.224215
+DDQN risk 20    -0.041510    -9.060875  0.047890         0.181966       0.215247

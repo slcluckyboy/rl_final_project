@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.scratch/
+.DS_Store
+data/*.csv
+*.zip
+demo.log
+demo_report.pptx
+demo_results/
+results_reproduction/

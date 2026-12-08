@@ -1,0 +1,6 @@
+Identical: metadata.json
+Identical: learning.csv
+Identical: metrics.csv
+Identical: summary.csv
+Identical: curves.csv
+All 12 weights and checkpoint metadata are identical; scaler matches exactly.

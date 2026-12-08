@@ -1,0 +1,13 @@
+Chart 1: 24 linked numeric values verified against project CSVs.
+Chart 2: 20 linked numeric values verified against project CSVs.
+Chart 3: 7 linked numeric values verified against project CSVs.
+Chart 4: 91 linked numeric values verified against project CSVs.
+Chart 5: 91 linked numeric values verified against project CSVs.
+Chart 6: 6 linked numeric values verified against project CSVs.
+File  report/final_project.pptx
+SHA-256  724a43ea2bc1e62029329a7f3d7cfe4b926a1a7256db35908276a31c3e9e4ffa
+Package, layout, first-party reimport, workbook-backed chart and typography validators passed.
+19 slides, 19 speaker-note pages, 6 editable charts and 3 editable tables.
+Verified editable cover fields for name, student ID and GitHub.
+Rendered the saved PPTX with LibreOffice Impress in headless mode and Poppler pdftoppm at 96 DPI.
+Visually inspected all 19 slide images for legibility, clipping and unintended overlap.

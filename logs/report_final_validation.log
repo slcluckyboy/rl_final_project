@@ -1,0 +1,8 @@
+Validated updated report/final_project.pptx from the saved candidate.
+Editable charts and embedded workbook/cached values agree with the unchanged source charts or fee CSV. {1: 24, 2: 20, 3: 91, 4: 91, 5: 30} numeric values by chart, 256 total.
+Verified data cells in new slides 13, 17 and 19 against supplemental tables and verified the original scorecard and cover against their source.
+Inspected OOXML package and counted 20 slide parts, 20 notes pages, 5 native charts, 7 native tables.
+Rendered all 20 slides using headless LibreOffice Impress and Poppler at 96 dpi. The 13 unchanged slides are pixel-identical to the previous render.
+Final PowerPoint SHA-256 d3cd8d14ffb7744f084935175c98c9589fe1b0cb0e0b9fa1c1571bf06f9d9afb
+Visually inspected the seven revised slides. All were legible with intact chart labels and table text.
+The README authoring command was also run against a separate output path. The regenerated package passed the same chart, table, notes and cover assertions.

@@ -1,0 +1,20 @@
+test_ddqn_selects_online_and_evaluates_with_target (test_env.BellmanTargetTests.test_ddqn_selects_online_and_evaluates_with_target) ... ok
+test_three_seed_ci_uses_sample_sd_and_student_t (test_env.MetricTests.test_three_seed_ci_uses_sample_sd_and_student_t) ... ok
+test_wealth_drawdown_and_annualization (test_env.MetricTests.test_wealth_drawdown_and_annualization) ... ok
+test_zero_variance_cash_has_undefined_sharpe (test_env.MetricTests.test_zero_variance_cash_has_undefined_sharpe) ... ok
+test_exact_feature_alignment (test_env.PreprocessingTests.test_exact_feature_alignment) ... ok
+test_gap_ends_training_run_and_requires_fresh_history (test_env.PreprocessingTests.test_gap_ends_training_run_and_requires_fresh_history) ... ok
+test_mutating_current_and_future_bars_cannot_change_current_state (test_env.PreprocessingTests.test_mutating_current_and_future_bars_cannot_change_current_state) ... ok
+test_reader_handles_epoch_units_and_rejects_invalid_rows (test_env.PreprocessingTests.test_reader_handles_epoch_units_and_rejects_invalid_rows) ... ok
+test_scaler_excludes_validation_and_test (test_env.PreprocessingTests.test_scaler_excludes_validation_and_test) ... ok
+test_split_does_not_use_next_partition_open (test_env.PreprocessingTests.test_split_does_not_use_next_partition_open) ... ok
+test_validation_and_test_refuse_gaps (test_env.PreprocessingTests.test_validation_and_test_refuse_gaps) ... ok
+test_batched_policy_matches_sequential_greedy_execution (test_env.TradingEnvironmentTests.test_batched_policy_matches_sequential_greedy_execution) ... ok
+test_cash_reward_and_episode_reset (test_env.TradingEnvironmentTests.test_cash_reward_and_episode_reset) ... ok
+test_downside_penalty_and_fee_only_on_switch (test_env.TradingEnvironmentTests.test_downside_penalty_and_fee_only_on_switch) ... ok
+test_position_state_and_execution (test_env.TradingEnvironmentTests.test_position_state_and_execution) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.732s
+
+OK

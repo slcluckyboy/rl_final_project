@@ -1,0 +1,88 @@
+Original data, results, weights and figures checked against original delivery: 25 files identical
+Verified greedy actions from 12 frozen networks and all baseline rules, with 15 policies × 2 periods × 5 fee scenarios
+val mean compounded net return in percent
+fee            0.00000   0.00025   0.00050   0.00100   0.00200
+method                                                        
+Buy & Hold    121.0996  121.0443  120.9891  120.8785  120.6574
+Cash            0.0000    0.0000    0.0000    0.0000    0.0000
+DDQN           66.2166   17.8295  -16.3303  -57.5878  -88.8568
+DDQN risk 20   32.2433   -3.8063  -29.5186  -61.3667  -87.5123
+DDQN risk 5    53.9449    9.8165  -21.4806  -59.5663  -88.9462
+DQN            56.7284    7.8605  -25.6297  -64.4543  -91.7260
+Momentum       42.9844   15.4640   -6.7645  -39.2171  -74.1833
+val base fee mean decomposition, exposure, turnover and fixed-exposure timing
+                 gross    fee_pp       net  gross_log   fee_log   net_log  exposure  turnover  switches  timing_log
+method                                                                                                             
+Buy & Hold    1.210996  0.002211  1.208785   0.793443 -0.001001  0.792443  1.000000  0.000114       1.0    0.000000
+Cash          0.000000  0.000000  0.000000   0.000000  0.000000  0.000000  0.000000  0.000000       0.0    0.000000
+DDQN          0.662166  1.238044 -0.575878   0.479707 -1.367684 -0.887977  0.420585  0.155642    1367.0    0.145996
+DDQN risk 20  0.322433  0.936100 -0.613667   0.270672 -1.280640 -1.009968  0.198527  0.145736    1280.0    0.113152
+DDQN risk 5   0.539449  1.135112 -0.595663   0.426329 -1.347674 -0.921345  0.383164  0.153364    1347.0    0.122310
+DQN           0.567284  1.211827 -0.644543   0.438344 -1.523762 -1.085418  0.346882  0.173403    1523.0    0.163113
+Momentum      0.429844  0.822015 -0.392171   0.357565 -0.855428 -0.497862  0.538085  0.097347     855.0   -0.069374
+test mean compounded net return in percent
+fee           0.00000  0.00025  0.00050  0.00100  0.00200
+method                                                   
+Buy & Hold    -6.2491  -6.2726  -6.2960  -6.3429  -6.4366
+Cash           0.0000   0.0000   0.0000   0.0000   0.0000
+DDQN           6.9659 -15.1383 -32.5485 -57.1544 -82.3607
+DDQN risk 20  41.8247  10.6079 -12.9091 -44.4903 -75.1532
+DDQN risk 5   28.6147   2.4523 -18.0575 -46.9553 -76.7652
+DQN            4.0219 -23.7725 -43.9700 -69.4695 -90.6647
+Momentum     -27.2874 -41.5900 -53.0818 -69.7324 -87.4118
+test base fee mean decomposition, exposure, turnover and fixed-exposure timing
+                 gross    fee_pp       net  gross_log   fee_log   net_log  exposure  turnover     switches  timing_log
+method                                                                                                                
+Buy & Hold   -0.062491  0.000938 -0.063429  -0.064529 -0.001001 -0.065530  1.000000  0.000114     1.000000    0.000000
+Cash          0.000000  0.000000  0.000000   0.000000  0.000000  0.000000  0.000000  0.000000     0.000000    0.000000
+DDQN          0.069659  0.641203 -0.571544   0.003929 -0.965149 -0.961221  0.495985  0.110134   964.666667    0.035934
+DDQN risk 20  0.418247  0.863150 -0.444903   0.278336 -1.000834 -0.722498  0.216615  0.114206  1000.333333    0.292314
+DDQN risk 5   0.286147  0.755700 -0.469553   0.192674 -0.973153 -0.780480  0.467481  0.111048   972.666667    0.222840
+DQN           0.040219  0.734914 -0.694695   0.024373 -1.263965 -1.239592  0.417590  0.144233  1263.333333    0.051320
+Momentum     -0.272874  0.424451 -0.697324  -0.318655 -0.876438 -1.195093  0.514556  0.100011   876.000000   -0.285451
+validation logs 60 all returns negative? True
+learned mean validation net / mean explored training reward by step
+       val_return  train_reward_mean
+step                                
+6000    -0.724883          -0.058143
+12000   -0.714284          -0.045611
+18000   -0.721330          -0.019731
+24000   -0.665633          -0.002233
+30000   -0.684522           0.011800
+Matched seeds DDQN risk 5 vs DDQN net pp means and 95% CI 10.19915184762552 -15.21842684859814 35.61673054384918 individual diffs [21.618725777764002, 1.8648940172196316, 7.113835747892927]
+Matched seeds DDQN risk 5 vs DDQN mdd pp means and 95% CI -5.613977931295859 -13.764560723998454 2.536604861406734 individual diffs [-8.000398007335296, -1.8724261203137083, -6.969109666238571]
+Matched seeds DDQN risk 20 vs DDQN net pp means and 95% CI 12.6641166940285 -12.649935028632196 37.9781684166892 individual diffs [22.899267149746237, 2.5193136578484765, 12.573769274490786]
+Matched seeds DDQN risk 20 vs DDQN mdd pp means and 95% CI -8.206498659205822 -21.750764612707727 5.33776729429608 individual diffs [-7.4211240576037785, -3.189474903425582, -14.008897016588106]
+Original result files and the pre-existing archived deliverable were read only.
+Original environment repeated with zero fees for 2024
+      method  seed  gross_return_pct  switches  fee_break_even_bps
+         DQN    42           63.2705      1343              3.6497
+         DQN   123           80.5690      1434              4.1201
+         DQN  2024           26.3457      1792              1.3049
+        DDQN    42           37.5807      1119              2.8507
+        DDQN   123          124.6000      1441              5.6136
+        DDQN  2024           36.4692      1541              2.0175
+ DDQN risk 5    42           42.0630      1069              3.2838
+ DDQN risk 5   123           76.3742      1457              3.8938
+ DDQN risk 5  2024           43.3974      1515              2.3789
+DDQN risk 20    42           42.6292       902              3.9358
+DDQN risk 20   123            8.3564      1228              0.6535
+DDQN risk 20  2024           45.7443      1710              2.2026
+Existing verification: 15/15 unit tests passed. Original-artifact verify_results.py passed all paths and checkpoint selection.
+Supplement reconciliation passed for 150 fee runs, 70 summary rows including Student-t intervals, 60 matched-seed differences, and 20 validation progress rows.
+Test actions from delivered path CSV and validation actions from original simulator were independent of supplement.py.
+Verified 15 frozen policies against the formal test paths.
+Five fee scenarios across both splits yielded 150 per-policy rows and 60 paired estimates.
+Verified additive log P&L, multiplicative wealth and fee monotonicity.
+Readme inference-only reproduction command regenerated 8 supplement files byte-identically in a fresh temporary directory.
+Verified that the supplement CLI refuses an existing output path.
+All 36 relative README links resolve, including all 12 unique individual checkpoint download targets.
+Full training reproduction option was syntax-checked without launching it. It matched the delivered result in the pre-existing archived reproduction record.
+Handout verification (project_handout.pdf pp. 2–8)
+P2–4: Problem definition, state/action/reward, original Python environment trained on self-selected BTC spot data and method evaluation complete.
+P5: README links and replay instructions verified. Deliverables are staged locally. Cover identity and live GitHub URL, any team contributions, and Cyber Campus submission remain personal.
+P6: Dataset/splits, experiment setup and metrics, multi-model and risk-parameter comparison, three repeated seeds with CIs, discussion and follow-ups present.
+P7: Coverage across environment (25), algorithm/design (30), interpretation (30), and deliverable quality (15). The handout imposes no GPU, profitability or minimum-step requirement.
+P8: AI support permitted, student review before submission required.
+Candidate deck c0b28ea52a295022ff730723f892e61cacf1df47f190bc29dcc70457b29df7c8: 20 slides, identity fields intact; 256 chart data values matched both the inputs and embedded editable spreadsheets; 111 table data checks matched after display rounding.
+Visually verified fee decomposition, exposure, paired intervals and fee sensitivity in rendered slides 13 and 17–19.

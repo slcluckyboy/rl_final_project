@@ -1,0 +1,47 @@
+{
+  "market_sha256": "cdb38a5fbf74dd3fbfdfd739e25e729f8ef4e440e5c378b4e9b03b841b9f6b51",
+  "reference_fee": 0.001,
+  "fee_rates": [
+    0.0,
+    0.00025,
+    0.0005,
+    0.001,
+    0.002
+  ],
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "periods": {
+    "validation": {
+      "start": "2024-01-01T00:00:00+00:00",
+      "end": "2024-12-31T23:00:00+00:00",
+      "decisions": 8783
+    },
+    "test": {
+      "start": "2025-01-01T00:00:00+00:00",
+      "end": "2025-12-31T23:00:00+00:00",
+      "decisions": 8759
+    }
+  },
+  "inference_only": true,
+  "method": "Execute each frozen policy once per split then reprice the same actions at all fees.",
+  "fee_drag_definition": "Gross cumulative simple return minus net cumulative simple return.",
+  "timing_log_definition": "Gross log return minus exposure share times the buy-and-hold market log return.",
+  "validation": {
+    "checkpoint_evaluations": 60,
+    "negative_checkpoint_evaluations": 60,
+    "min_logged_net_return": -0.8632324418861773,
+    "max_logged_net_return": -0.4215326394815401,
+    "winners_at_final_step": 3,
+    "winners_with_same_net_return_selection": 12,
+    "validation_checkpoints": [
+      6000,
+      12000,
+      18000,
+      24000,
+      30000
+    ]
+  }
+}

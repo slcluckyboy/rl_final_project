@@ -1,0 +1,27 @@
+PASS. Verified all 12 frozen policies, 3 baselines, 131,385 test rows, wealth and metrics, checkpoint selection, archive CSV hash, scaler, and seed t intervals.
+Paired delta, DDQN λ=5 minus DDQN λ=0
+        return    sharpe       mdd  volatility  turnover  exposure
+seed                                                              
+42    0.216187  1.385550 -0.080004   -0.011670 -0.013015 -0.007878
+123   0.018649  0.123748 -0.018724   -0.007134  0.010732 -0.038703
+2024  0.071138  0.649798 -0.069691   -0.001780  0.005023 -0.038931
+                mean   ci_half
+return      0.101992  0.254176
+sharpe      0.719698  1.574444
+mdd        -0.056140  0.081506
+volatility -0.006861  0.012298
+turnover    0.000913  0.030792
+exposure   -0.028504  0.044375
+Paired delta, DDQN λ=20 minus DDQN λ=0
+        return    sharpe       mdd  volatility  turnover  exposure
+seed                                                              
+42    0.228993  1.427884 -0.074211   -0.028859 -0.022377 -0.031853
+123   0.025193 -1.788570 -0.031895   -0.114246  0.004567 -0.493778
+2024  0.125738  0.204276 -0.140089   -0.076759  0.030026 -0.312479
+                mean   ci_half
+return      0.126641  0.253141
+sharpe     -0.052137  4.032961
+mdd        -0.082065  0.135443
+volatility -0.073288  0.106320
+turnover    0.004072  0.065097
+exposure   -0.279370  0.578147

@@ -1,0 +1,36 @@
+Training DQN, seed 42 (30,000 steps)
+Saved DQN_seed42.pt at step 24,000
+Training DQN, seed 123 (30,000 steps)
+Saved DQN_seed123.pt at step 24,000
+Training DQN, seed 2024 (30,000 steps)
+Saved DQN_seed2024.pt at step 12,000
+Training DDQN, seed 42 (30,000 steps)
+Saved DDQN_seed42.pt at step 12,000
+Training DDQN, seed 123 (30,000 steps)
+Saved DDQN_seed123.pt at step 24,000
+Training DDQN, seed 2024 (30,000 steps)
+Saved DDQN_seed2024.pt at step 30,000
+Training DDQN risk 5, seed 42 (30,000 steps)
+Saved DDQN_risk_5_seed42.pt at step 12,000
+Training DDQN risk 5, seed 123 (30,000 steps)
+Saved DDQN_risk_5_seed123.pt at step 30,000
+Training DDQN risk 5, seed 2024 (30,000 steps)
+Saved DDQN_risk_5_seed2024.pt at step 30,000
+Training DDQN risk 20, seed 42 (30,000 steps)
+Saved DDQN_risk_20_seed42.pt at step 12,000
+Training DDQN risk 20, seed 123 (30,000 steps)
+Saved DDQN_risk_20_seed123.pt at step 18,000
+Training DDQN risk 20, seed 2024 (30,000 steps)
+Saved DDQN_risk_20_seed2024.pt at step 6,000
+Evaluating all frozen policies on the test split.
+      method  return_mean  sharpe_mean  mdd_mean  volatility_mean  turnover_mean
+        Cash     0.000000          NaN  0.000000         0.000000       0.000000
+  Buy & Hold    -0.063429     0.074820  0.347615         0.444384       0.000114
+    Momentum    -0.697324    -3.840111  0.710232         0.299546       0.100011
+         DQN    -0.694695    -4.406350  0.705202         0.268900       0.144233
+        DDQN    -0.571544    -3.068794  0.608776         0.277598       0.110134
+ DDQN risk 5    -0.469553    -2.349095  0.552637         0.270736       0.111048
+DDQN risk 20    -0.444903    -3.120930  0.526711         0.204310       0.114206
+real 59.30
+user 53.71
+sys 1.53

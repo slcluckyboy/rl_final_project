@@ -1,0 +1,55 @@
+{
+  "demo": false,
+  "source": "Binance Vision BTCUSDT Spot 1h, SHA-256 verified",
+  "sha256": "cdb38a5fbf74dd3fbfdfd739e25e729f8ef4e440e5c378b4e9b03b841b9f6b51",
+  "rows": 52569,
+  "data_start": "2020-01-01T00:00:00+00:00",
+  "data_end": "2025-12-31T23:00:00+00:00",
+  "missing_market_hours": 39,
+  "allow_training_gaps": true,
+  "steps": 30000,
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "fee": 0.001,
+  "lr": 0.0003,
+  "device": "cpu",
+  "torch": "2.15.0",
+  "python": "3.12.16",
+  "discount": 0.99,
+  "architecture": [
+    28,
+    128,
+    64,
+    2
+  ],
+  "episode_steps": 512,
+  "batch_size": 64,
+  "replay_capacity": 50000,
+  "learning_starts": 256,
+  "update_every": 4,
+  "target_sync_every": 500,
+  "validation_interval": 6000,
+  "validation_selection": "Max summed method-specific shaped reward; earliest checkpoint on tie",
+  "training_contiguous_runs": 17,
+  "split": {
+    "train": {
+      "start": "2020-01-02T01:00:00+00:00",
+      "end": "2023-12-31T23:00:00+00:00",
+      "decisions": 34583,
+      "excluded_clock_decisions": 455
+    },
+    "val": {
+      "start": "2024-01-01T00:00:00+00:00",
+      "end": "2024-12-31T23:00:00+00:00",
+      "decisions": 8783
+    },
+    "test": {
+      "start": "2025-01-01T00:00:00+00:00",
+      "end": "2025-12-31T23:00:00+00:00",
+      "decisions": 8759
+    }
+  }
+}

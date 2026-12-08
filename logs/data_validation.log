@@ -1,0 +1,30 @@
+$ .venv/bin/python -m py_compile download_data.py
+PASS: Python compilation
+$ .venv/bin/python download_data.py --start 2020-12 --end 2020-12 --output /var/folders/l7/1n0md68n29l775xllkwt9wbh0000gn/T/tmp.9FcGSfPRiY/2020-12.csv
+2020-12 739 complete hourly bars, checksum verified
+Checked 2 official daily archives. Recovered 0 hours, 5 unavailable for the hourly dataset.
+Saved 739 UTC bars to /var/folders/l7/1n0md68n29l775xllkwt9wbh0000gn/T/tmp.9FcGSfPRiY/2020-12.csv and audit to /var/folders/l7/1n0md68n29l775xllkwt9wbh0000gn/T/tmp.9FcGSfPRiY/2020-12.audit.json
+$ .venv/bin/python download_data.py --start 2025-01 --end 2025-01 --output /var/folders/l7/1n0md68n29l775xllkwt9wbh0000gn/T/tmp.9FcGSfPRiY/2025-01.csv
+2025-01 744 complete hourly bars, checksum verified
+Checked 0 official daily archives. Recovered 0 hours, 0 unavailable for the hourly dataset.
+Saved 744 UTC bars to /var/folders/l7/1n0md68n29l775xllkwt9wbh0000gn/T/tmp.9FcGSfPRiY/2025-01.csv and audit to /var/folders/l7/1n0md68n29l775xllkwt9wbh0000gn/T/tmp.9FcGSfPRiY/2025-01.audit.json
+$ .venv/bin/python - "$audit_work"  # Independent CSV/audit consistency and sample reproduction check
+PASS: CSV SHA-256 cdb38a5fbf74dd3fbfdfd739e25e729f8ef4e440e5c378b4e9b03b841b9f6b51
+PASS: 52,569/52,608 complete UTC hours, no duplicates or empty fields
+Coverage: 2020-01-01T00:00:00+00:00 to 2025-12-31T23:00:00+00:00
+Missing hours by year: {2020: 20, 2021: 17, 2023: 2}
+Monthly-source gaps: 31 absent and 8 irregular closes
+Archive checksums in audit: 72 monthly, 16 daily
+Usable hours recovered from official daily archives: 0
+PASS: millisecond and microsecond independently downloaded monthly samples match the formal dataset
+
+$ .venv/bin/python -  # Independent calendar arithmetic against formal split metadata
+PASS: training contains 34,583 valid decisions across 17 runs after 25-hour feature warm-up and endpoint exclusion
+PASS: val 2024-01-01T00:00:00+00:00 through 2024-12-31T23:00:00+00:00, 8,783 within-split open-to-open decisions
+PASS: test 2025-01-01T00:00:00+00:00 through 2025-12-31T23:00:00+00:00, 8,759 within-split open-to-open decisions
+
+$ .venv/bin/python -  # Match plotted prices and test endpoints to the formal input data
+PASS: price and split figure is a readable PNG (2059 × 773)
+PASS: all 15 baseline and model paths use the same 2025 hourly marks
+Buy & Hold uses real opens of 93,576.00 and 87,728.30 USDT, with a 0.10% entry fee
+Visual review: the chart shows BTCUSDT hourly opens and distinguishable training, validation, and test spans. The 2024 and 2025 color boundaries align with the year ticks.
